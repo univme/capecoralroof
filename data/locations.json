@@ -1,0 +1,580 @@
+[
+  {
+    "slug": "cape-coral",
+    "name": "Cape Coral",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Cape Coral.",
+    "context": [
+      "Canal-front and waterfront exposure",
+      "Tile, shingle, metal, and low-slope systems",
+      "Hurricane and wind-driven rain",
+      "Fast-growing residential and commercial inventory"
+    ],
+    "neighborhoods": [
+      "Southwest Cape",
+      "Southeast Cape",
+      "Northwest Cape",
+      "Northeast Cape",
+      "Yacht Club area",
+      "Burnt Store corridor"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Cape Coral? ",
+        "Requests can be submitted for Cape Coral. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "fort-myers",
+    "name": "Fort Myers",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Fort Myers.",
+    "context": [
+      "Mixed historic and newer building stock",
+      "Commercial and multifamily demand",
+      "Storm repair and capital planning",
+      "Steep- and low-slope systems"
+    ],
+    "neighborhoods": [
+      "Downtown",
+      "McGregor corridor",
+      "Gateway",
+      "Iona",
+      "Buckingham",
+      "South Fort Myers"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Fort Myers? ",
+        "Requests can be submitted for Fort Myers. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "north-fort-myers",
+    "name": "North Fort Myers",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in North Fort Myers.",
+    "context": [
+      "Varied residential and rural properties",
+      "Metal, shingle, and low-slope systems",
+      "Storm and tree impact",
+      "Large-lot access considerations"
+    ],
+    "neighborhoods": [
+      "Bayshore",
+      "Palmona Park",
+      "Lochmoor",
+      "Herons Glen",
+      "Riverbend",
+      "Slater Road"
+    ],
+    "faqs": [
+      [
+        "Does the network cover North Fort Myers? ",
+        "Requests can be submitted for North Fort Myers. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "pine-island",
+    "name": "Pine Island",
+    "county": "Lee County",
+    "zone": "Coastal service area",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Pine Island.",
+    "context": [
+      "Salt-air exposure",
+      "Island access and logistics",
+      "Wind-driven rain",
+      "Metal and shingle demand"
+    ],
+    "neighborhoods": [
+      "Bokeelia",
+      "Pineland",
+      "St. James City",
+      "Pine Island Center"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Pine Island? ",
+        "Requests can be submitted for Pine Island. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "matlacha",
+    "name": "Matlacha",
+    "county": "Lee County",
+    "zone": "Coastal service area",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Matlacha.",
+    "context": [
+      "Coastal salt exposure",
+      "Compact sites and staging",
+      "Wind and water exposure",
+      "Older and renovated structures"
+    ],
+    "neighborhoods": [
+      "Matlacha Isles",
+      "Pine Island Road",
+      "Waterfront properties"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Matlacha? ",
+        "Requests can be submitted for Matlacha. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "estero",
+    "name": "Estero",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Estero.",
+    "context": [
+      "Planned communities and HOA requirements",
+      "Tile and shingle roofs",
+      "Retail and multifamily low-slope systems",
+      "Architectural review coordination"
+    ],
+    "neighborhoods": [
+      "Corkscrew",
+      "The Brooks",
+      "Bella Terra",
+      "Stoneybrook",
+      "West Bay",
+      "Estero Parkway"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Estero? ",
+        "Requests can be submitted for Estero. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "bonita-springs",
+    "name": "Bonita Springs",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Bonita Springs.",
+    "context": [
+      "Coastal and inland exposure",
+      "Tile, metal, and shingle demand",
+      "Luxury and association properties",
+      "Commercial low-slope roofs"
+    ],
+    "neighborhoods": [
+      "Bonita Bay",
+      "Pelican Landing",
+      "Spanish Wells",
+      "Imperial Shores",
+      "Downtown Bonita",
+      "East Bonita"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Bonita Springs? ",
+        "Requests can be submitted for Bonita Springs. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "lehigh-acres",
+    "name": "Lehigh Acres",
+    "county": "Lee County",
+    "zone": "Primary market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Lehigh Acres.",
+    "context": [
+      "Large residential service area",
+      "Shingle and metal demand",
+      "New construction and investment properties",
+      "Storm and tree exposure"
+    ],
+    "neighborhoods": [
+      "Westminster",
+      "Mirror Lakes",
+      "Greenbriar",
+      "Sunshine",
+      "Joel Boulevard",
+      "Homestead Road"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Lehigh Acres? ",
+        "Requests can be submitted for Lehigh Acres. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "naples",
+    "name": "Naples",
+    "county": "Collier County",
+    "zone": "South market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Naples.",
+    "context": [
+      "Luxury and architecturally controlled properties",
+      "Tile and metal systems",
+      "Coastal exposure",
+      "HOA, condominium, and commercial planning"
+    ],
+    "neighborhoods": [
+      "Old Naples",
+      "North Naples",
+      "Golden Gate Estates",
+      "Pelican Bay",
+      "Port Royal",
+      "East Naples"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Naples? ",
+        "Requests can be submitted for Naples. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "sanibel",
+    "name": "Sanibel",
+    "county": "Lee County",
+    "zone": "Island service area",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Sanibel.",
+    "context": [
+      "Island logistics",
+      "Salt and wind exposure",
+      "Storm-recovery conditions",
+      "Specialty and elevated properties"
+    ],
+    "neighborhoods": [
+      "East End",
+      "Gulf Pines",
+      "The Dunes",
+      "West Gulf Drive",
+      "Sanibel-Captiva Road"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Sanibel? ",
+        "Requests can be submitted for Sanibel. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "captiva",
+    "name": "Captiva",
+    "county": "Lee County",
+    "zone": "Island service area",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Captiva.",
+    "context": [
+      "Remote and constrained access",
+      "High coastal exposure",
+      "Specialty homes and hospitality",
+      "Storm restoration"
+    ],
+    "neighborhoods": [
+      "Captiva Village",
+      "South Seas area",
+      "Captiva Drive"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Captiva? ",
+        "Requests can be submitted for Captiva. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "port-charlotte",
+    "name": "Port Charlotte",
+    "county": "Charlotte County",
+    "zone": "North market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Port Charlotte.",
+    "context": [
+      "Large residential inventory",
+      "Shingle, metal, tile, and low-slope roofs",
+      "Storm history",
+      "Commercial corridor demand"
+    ],
+    "neighborhoods": [
+      "Murdock",
+      "South Gulf Cove",
+      "Harbor Boulevard",
+      "Edgewater",
+      "Charlotte Harbor"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Port Charlotte? ",
+        "Requests can be submitted for Port Charlotte. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "punta-gorda",
+    "name": "Punta Gorda",
+    "county": "Charlotte County",
+    "zone": "North market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Punta Gorda.",
+    "context": [
+      "Waterfront and historic properties",
+      "Metal, tile, and shingle systems",
+      "Commercial and association projects",
+      "Coastal wind and rain"
+    ],
+    "neighborhoods": [
+      "Punta Gorda Isles",
+      "Burnt Store",
+      "Downtown",
+      "Deep Creek",
+      "Harbor Heights"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Punta Gorda? ",
+        "Requests can be submitted for Punta Gorda. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "englewood",
+    "name": "Englewood",
+    "county": "Charlotte and Sarasota Counties",
+    "zone": "North coastal market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Englewood.",
+    "context": [
+      "Coastal exposure",
+      "Mixed county jurisdictions",
+      "Storm-related demand",
+      "Metal and shingle systems"
+    ],
+    "neighborhoods": [
+      "Englewood Isles",
+      "Manasota Key",
+      "Grove City",
+      "Old Englewood",
+      "Placida Road"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Englewood? ",
+        "Requests can be submitted for Englewood. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "babcock-ranch",
+    "name": "Babcock Ranch",
+    "county": "Charlotte and Lee Counties",
+    "zone": "Growth market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Babcock Ranch.",
+    "context": [
+      "Newer construction",
+      "Community design requirements",
+      "Solar and energy coordination",
+      "Builder and warranty context"
+    ],
+    "neighborhoods": [
+      "Lake Timber",
+      "Parkside",
+      "Trail's Edge",
+      "Edgewater",
+      "Midtown"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Babcock Ranch? ",
+        "Requests can be submitted for Babcock Ranch. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "alva",
+    "name": "Alva",
+    "county": "Lee County",
+    "zone": "East market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in Alva.",
+    "context": [
+      "Rural access and large properties",
+      "Metal and shingle systems",
+      "Agricultural and accessory structures",
+      "Tree and storm exposure"
+    ],
+    "neighborhoods": [
+      "North River Road",
+      "Palm Beach Boulevard",
+      "River Hall",
+      "Alva village"
+    ],
+    "faqs": [
+      [
+        "Does the network cover Alva? ",
+        "Requests can be submitted for Alva. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  },
+  {
+    "slug": "labelle",
+    "name": "LaBelle",
+    "county": "Hendry County",
+    "zone": "East market",
+    "summary": "Request roofing inspections, repair, replacement, storm response, commercial service, and contractor matching in LaBelle.",
+    "context": [
+      "Rural and agricultural properties",
+      "Metal roof demand",
+      "Residential growth",
+      "Commercial and institutional needs"
+    ],
+    "neighborhoods": [
+      "Downtown LaBelle",
+      "Port LaBelle",
+      "Caloosa Estates",
+      "SR-80 corridor"
+    ],
+    "faqs": [
+      [
+        "Does the network cover LaBelle? ",
+        "Requests can be submitted for LaBelle. Actual availability depends on the Kancor Companies, service, property, weather, and workload."
+      ],
+      [
+        "Can I request a contractor by roof type?",
+        "Yes. Select metal, tile, shingle, flat, or another system in the request so matching can consider capability."
+      ],
+      [
+        "Does the platform have a local office here?",
+        "No local office is implied by this page. It describes matching coverage, not a physical location or completed projects."
+      ]
+    ]
+  }
+]

@@ -1,0 +1,780 @@
+[
+  {
+    "slug": "roof-replacement",
+    "title": "Roof Replacement",
+    "short": "Replacement",
+    "kicker": "Plan the next roof with confidence",
+    "summary": "Compare replacement paths for homes, associations, commercial buildings, and new construction.",
+    "answer": "CapeCoralRoof.com helps Southwest Florida property owners request roof replacement evaluations from independent local contractors. The contractor assesses the existing assembly, recommends suitable systems, provides its own scope and price, and remains responsible for permits, installation, warranties, and code compliance.",
+    "signs": [
+      "Recurring leaks",
+      "Widespread material failure",
+      "Advanced roof age",
+      "Storm-related damage",
+      "Major renovation",
+      "Long-term ownership planning"
+    ],
+    "systems": [
+      "Architectural shingles",
+      "Standing-seam metal",
+      "Concrete or clay tile",
+      "TPO and low-slope membranes",
+      "Roof coatings where suitable"
+    ],
+    "faqs": [
+      [
+        "How do I know whether replacement is necessary?",
+        "A contractor should inspect the covering, deck, flashings, penetrations, drainage, and interior evidence before recommending repair or replacement."
+      ],
+      [
+        "How long does replacement take?",
+        "Timing depends on size, material, permitting, weather, access, crew availability, and concealed deck repairs."
+      ],
+      [
+        "Can I compare materials?",
+        "Yes. Ask about installed cost, maintenance, weight, coastal exposure, expected service life, and warranty terms for each suitable system."
+      ]
+    ]
+  },
+  {
+    "slug": "roof-repair",
+    "title": "Roof Repair",
+    "short": "Roof Repair",
+    "kicker": "Find the source. Define the repair.",
+    "summary": "Request an evaluation for leaks, damaged materials, flashing failures, and isolated roof problems.",
+    "answer": "Roof repair begins with identifying the likely entry point and the conditions that allowed water or wind damage. The platform routes requests to Kancor Companies who can inspect the property, explain findings, and provide repair options under their own contract.",
+    "signs": [
+      "Ceiling stains",
+      "Missing or lifted shingles",
+      "Cracked or displaced tiles",
+      "Damaged flashing",
+      "Loose metal panels",
+      "Ponding or membrane damage"
+    ],
+    "systems": [
+      "Shingle repair",
+      "Metal repair",
+      "Tile repair",
+      "TPO or EPDM repair",
+      "Modified bitumen repair"
+    ],
+    "faqs": [
+      [
+        "Can a leak be repaired without replacement?",
+        "Often, but not always. The answer depends on the source, surrounding condition, concealed damage, material compatibility, and expected durability."
+      ],
+      [
+        "Why can a stain appear away from the damage?",
+        "Water can travel along decking, framing, underlayment, or penetrations before becoming visible indoors."
+      ],
+      [
+        "Is an estimate always free?",
+        "Inspection and estimate terms vary by Kancor Companies and property type. Any fee should be disclosed before scheduling."
+      ]
+    ]
+  },
+  {
+    "slug": "emergency-roof-repair",
+    "title": "Emergency Roof Repair",
+    "short": "Emergency",
+    "kicker": "Active leak or exposed structure?",
+    "summary": "Request priority contact for urgent leaks, storm openings, displaced materials, and temporary dry-in needs.",
+    "answer": "For an active leak or roof opening, protect people first, avoid electrical and structural hazards, and request professional help. A priority request does not guarantee immediate service; response depends on weather, safety, access, location, and contractor availability.",
+    "signs": [
+      "Water entering occupied space",
+      "Open roof area",
+      "Fallen tree or impact",
+      "Large material loss",
+      "Sagging ceiling",
+      "Electrical exposure"
+    ],
+    "systems": [
+      "Temporary dry-in",
+      "Tarping where appropriate",
+      "Leak mitigation",
+      "Emergency stabilization",
+      "Follow-up repair or replacement"
+    ],
+    "faqs": [
+      [
+        "Does priority mean immediate service?",
+        "No. Severe weather can create widespread demand and unsafe working conditions. Contractors determine safe availability."
+      ],
+      [
+        "Should I climb onto the roof?",
+        "No. Wet or damaged roofs can be unstable and slippery. Document conditions only from safe locations."
+      ],
+      [
+        "Can a contractor document storm damage?",
+        "A contractor can document visible roofing conditions and propose work. Insurance coverage remains the insurer's decision."
+      ]
+    ]
+  },
+  {
+    "slug": "roof-inspections",
+    "title": "Roof Inspections",
+    "short": "Inspections",
+    "kicker": "Know the condition before deciding",
+    "summary": "Connect with a local professional for condition, maintenance, purchase, sale, or project-planning inspections.",
+    "answer": "A roofing inspection typically reviews visible roof coverings, flashings, penetrations, drainage, transitions, and accessible signs of moisture or deterioration. The Kancor Companies should explain the scope, limitations, fees, and whether a written report is included.",
+    "signs": [
+      "Property purchase or sale",
+      "Post-storm concern",
+      "Recurring maintenance issue",
+      "Roof-age uncertainty",
+      "Planned replacement",
+      "Reserve planning"
+    ],
+    "systems": [
+      "Visual condition review",
+      "Maintenance assessment",
+      "Storm evaluation",
+      "Commercial roof review",
+      "Pre-project inspection"
+    ],
+    "faqs": [
+      [
+        "Is this the same as a home inspection?",
+        "No. A roofing contractor's inspection focuses on the roof assembly, while a home inspection is broader and typically less specialized."
+      ],
+      [
+        "Will I receive photos?",
+        "Photo and report practices vary. Confirm desired deliverables and fees before scheduling."
+      ],
+      [
+        "Can an inspection decide insurance coverage?",
+        "No. A contractor can report visible conditions; the insurer interprets the policy and decides coverage."
+      ]
+    ]
+  },
+  {
+    "slug": "insurance-related-roof-inspections",
+    "title": "Insurance-Related Roof Inspections",
+    "short": "Insurance Inspection",
+    "kicker": "Document conditions. Understand the scope.",
+    "summary": "Request an evaluation for visible roof damage related to wind, hail, falling debris, or water intrusion.",
+    "answer": "The platform can connect property owners with contractors who inspect and document visible roofing conditions and provide repair or replacement scopes. Contractors do not determine coverage, negotiate claims as public adjusters, or guarantee insurer payment.",
+    "signs": [
+      "Recent severe weather",
+      "Insurer-requested documentation",
+      "Visible impact or wind effects",
+      "New water staining",
+      "Missing materials",
+      "Emergency mitigation"
+    ],
+    "systems": [
+      "Wind observations",
+      "Impact observations",
+      "Leak-source review",
+      "Repair scope",
+      "Replacement scope"
+    ],
+    "faqs": [
+      [
+        "Can a contractor meet my adjuster?",
+        "Some contractors offer site meetings, but availability and terms vary."
+      ],
+      [
+        "Can you promise claim approval?",
+        "No. Coverage depends on the policy, cause, documentation, exclusions, deductibles, and insurer decision."
+      ],
+      [
+        "Does the contractor act as a public adjuster?",
+        "Not unless separately licensed and retained for that regulated role. Roofing and claim representation are different services."
+      ]
+    ]
+  },
+  {
+    "slug": "storm-damage-roofing",
+    "title": "Storm Damage Roofing",
+    "short": "Storm Damage",
+    "kicker": "After the storm, begin with a safe assessment",
+    "summary": "Request local help for wind, rain, hail, debris impact, and storm-related roof damage.",
+    "answer": "Storm damage may include displaced materials, lifted edges, fractured tiles, punctured membranes, damaged flashings, impact points, and water entry. A professional inspection can distinguish visible storm effects from age, maintenance, and pre-existing conditions.",
+    "signs": [
+      "Debris impact",
+      "Missing shingles or tiles",
+      "Lifted metal edges",
+      "Membrane punctures",
+      "New leaks",
+      "Damaged accessories"
+    ],
+    "systems": [
+      "Shingle",
+      "Tile",
+      "Metal",
+      "Flat and low-slope",
+      "Temporary mitigation"
+    ],
+    "faqs": [
+      [
+        "When should I request an inspection?",
+        "Request help as soon as it is safe when you see damage or new leakage. Regional demand may affect scheduling."
+      ],
+      [
+        "What should I photograph?",
+        "From safe ground or interior locations, document visible damage, staining, fallen debris, affected rooms, and temporary measures."
+      ],
+      [
+        "Can small damage leak later?",
+        "Yes. Some displaced materials or flashing damage may not create immediate interior symptoms."
+      ]
+    ]
+  },
+  {
+    "slug": "hurricane-roof-damage",
+    "title": "Hurricane Roof Damage",
+    "short": "Hurricane Damage",
+    "kicker": "Florida storm response without the runaround",
+    "summary": "Request a hurricane-related evaluation, emergency mitigation, repair, or replacement consultation.",
+    "answer": "Hurricane damage can involve wind uplift, wind-driven rain, airborne debris, displaced tile, damaged panels, shingle loss, membrane punctures, and compromised flashings. Safety, temporary protection, documentation, and a professional scope should come before permanent work.",
+    "signs": [
+      "Roof opening",
+      "Widespread displacement",
+      "Structural impact",
+      "Water intrusion",
+      "Debris puncture",
+      "Detached accessories"
+    ],
+    "systems": [
+      "Emergency dry-in",
+      "Shingle",
+      "Metal",
+      "Tile",
+      "TPO and low-slope",
+      "Full replacement"
+    ],
+    "faqs": [
+      [
+        "Can permanent work begin immediately?",
+        "It may depend on material availability, permits, safety, access, contractor capacity, and owner or insurer authorization."
+      ],
+      [
+        "What is a temporary dry-in?",
+        "It is temporary weather protection intended to reduce additional water entry until permanent work can be completed."
+      ],
+      [
+        "Does CapeCoralRoof.com perform the work?",
+        "No. Independent Kancor Companies control inspections, proposals, contracts, scheduling, and work."
+      ]
+    ]
+  },
+  {
+    "slug": "metal-roofing",
+    "title": "Metal Roofing",
+    "short": "Metal Roofing",
+    "kicker": "Clean lines. Long-term roof strategy.",
+    "summary": "Explore standing-seam and other metal roofing options for Florida homes and commercial properties.",
+    "answer": "Metal roofing can provide a durable, low-maintenance roof covering when the system, substrate, fasteners, flashings, ventilation, and installation details are correctly selected. A contractor should evaluate exposure, geometry, coastal conditions, structure, budget, and appearance.",
+    "signs": [
+      "Planned replacement",
+      "Coastal exposure concerns",
+      "Modern aesthetic goals",
+      "Long-term ownership",
+      "Energy-performance interest",
+      "New construction"
+    ],
+    "systems": [
+      "Standing seam",
+      "5V-crimp",
+      "Exposed-fastener panels",
+      "Metal tile profiles",
+      "Commercial metal systems"
+    ],
+    "faqs": [
+      [
+        "Is metal suitable near the coast?",
+        "It can be, but metal type, coating, fasteners, cut edges, salt exposure, maintenance, and manufacturer restrictions matter."
+      ],
+      [
+        "Is metal roofing noisy?",
+        "Interior sound depends on the deck, underlayment, insulation, attic, assembly, and weather."
+      ],
+      [
+        "Can metal go over an existing roof?",
+        "Sometimes, subject to code, manufacturer instructions, condition, attachment, weight, and contractor assessment."
+      ]
+    ]
+  },
+  {
+    "slug": "tile-roofing",
+    "title": "Tile Roofing",
+    "short": "Tile Roofing",
+    "kicker": "Florida architecture. Engineered details.",
+    "summary": "Connect with professionals experienced in concrete and clay tile inspection, repair, and replacement.",
+    "answer": "Tile roofing combines a durable outer covering with underlayment and flashing that perform much of the water-management work. Attachment, walkability, replacement-tile compatibility, valleys, penetrations, and underlayment condition are central.",
+    "signs": [
+      "Cracked or slipped tile",
+      "Aging underlayment",
+      "Leak near valleys",
+      "Impact damage",
+      "Profile mismatch",
+      "Planned re-roof"
+    ],
+    "systems": [
+      "Concrete tile",
+      "Clay tile",
+      "Flat profile",
+      "Barrel profile",
+      "Lightweight options where suitable"
+    ],
+    "faqs": [
+      [
+        "Does one broken tile require replacement?",
+        "Not necessarily. A contractor should assess the cause, surrounding tiles, attachment, underlayment, flashing, and compatible material availability."
+      ],
+      [
+        "Why can intact tile roofs leak?",
+        "Water can enter through underlayment, flashings, penetrations, valleys, transitions, or concealed broken tiles."
+      ],
+      [
+        "Can tile be pressure washed?",
+        "Aggressive cleaning can damage tile, coatings, attachments, flashings, and underlayment. Follow manufacturer guidance."
+      ]
+    ]
+  },
+  {
+    "slug": "shingle-roofing",
+    "title": "Shingle Roofing",
+    "short": "Shingle Roofing",
+    "kicker": "High-value protection with modern options",
+    "summary": "Request repair or replacement options for architectural and specialty asphalt shingle roofs.",
+    "answer": "Architectural asphalt shingles offer broad style, color, warranty, and budget options. Performance depends on the complete assembly: deck, underlayment, starter, fasteners, flashing, ventilation, ridge, and installation details.",
+    "signs": [
+      "Missing shingles",
+      "Lifted edges",
+      "Granule loss",
+      "Exposed mat",
+      "Flashing problems",
+      "Aging roof"
+    ],
+    "systems": [
+      "Architectural shingles",
+      "Impact-rated options",
+      "Designer shingles",
+      "Starter and ridge systems",
+      "Ventilation"
+    ],
+    "faqs": [
+      [
+        "What is an architectural shingle?",
+        "It is a laminated asphalt shingle that creates more dimension than a traditional three-tab product."
+      ],
+      [
+        "How does ventilation matter?",
+        "Balanced intake and exhaust can help manage attic heat and moisture, subject to the building configuration."
+      ],
+      [
+        "Can isolated missing shingles be repaired?",
+        "Often, if compatible material is available and the surrounding roof remains serviceable."
+      ]
+    ]
+  },
+  {
+    "slug": "flat-roofing",
+    "title": "Flat & Low-Slope Roofing",
+    "short": "Flat Roofing",
+    "kicker": "Drainage, details, dependable membranes",
+    "summary": "Connect with commercial and residential professionals for TPO, EPDM, modified bitumen, and coatings.",
+    "answer": "Low-slope roofs require careful attention to drainage, seams, penetrations, edge conditions, insulation, substrate, and transitions. A contractor should identify the existing assembly and moisture conditions before recommending repair, restoration, recover, or replacement.",
+    "signs": [
+      "Ponding water",
+      "Open seams",
+      "Punctures",
+      "Blisters",
+      "Edge failure",
+      "Interior leaks"
+    ],
+    "systems": [
+      "TPO",
+      "EPDM",
+      "Modified bitumen",
+      "Built-up roofing",
+      "Silicone or acrylic coatings"
+    ],
+    "faqs": [
+      [
+        "Is a flat roof completely flat?",
+        "It should have positive drainage through slope, tapered insulation, drains, scuppers, or gutters."
+      ],
+      [
+        "Can it be coated instead of replaced?",
+        "Sometimes. Compatibility, adhesion, moisture, substrate, details, drainage, and manufacturer requirements must be evaluated."
+      ],
+      [
+        "What causes punctures?",
+        "Foot traffic, debris, service work, sharp substrate, fasteners, and storm impact can damage membranes."
+      ]
+    ]
+  },
+  {
+    "slug": "tpo-roofing",
+    "title": "TPO Roofing",
+    "short": "TPO",
+    "kicker": "Single-ply performance for low-slope roofs",
+    "summary": "Request TPO repair, maintenance, recover, or replacement consultation.",
+    "answer": "TPO is a heat-welded single-ply membrane used on low-slope roofs. Performance depends on membrane selection, attachment, insulation, cover board, seam welding, penetration details, perimeter securement, drainage, and maintenance.",
+    "signs": [
+      "Open seams",
+      "Punctures",
+      "Loose flashing",
+      "Aging membrane",
+      "Wet insulation",
+      "Ponding"
+    ],
+    "systems": [
+      "Mechanically attached TPO",
+      "Adhered TPO",
+      "Recover assemblies",
+      "Insulation and cover board",
+      "Flashing repairs"
+    ],
+    "faqs": [
+      [
+        "Can TPO seams be repaired?",
+        "Many seam and flashing issues can be repaired when the membrane remains compatible and serviceable."
+      ],
+      [
+        "Does white TPO reduce heat?",
+        "Reflective membranes can reduce solar heat gain at the surface, while whole-building results depend on insulation, HVAC, and occupancy."
+      ],
+      [
+        "How is wet insulation identified?",
+        "Methods can include visual review, test cuts, moisture scanning, or other project-specific investigation."
+      ]
+    ]
+  },
+  {
+    "slug": "commercial-roofing",
+    "title": "Commercial Roofing",
+    "short": "Commercial",
+    "kicker": "Roof strategy for operating properties",
+    "summary": "Route commercial inspections, repairs, maintenance, coatings, recover, and replacement requests.",
+    "answer": "CapeCoralRoof.com helps commercial owners and managers request roofing services from Kancor Companies. Each contractor controls its qualifications, proposal, safety plan, schedule, permits, warranties, and work.",
+    "signs": [
+      "Recurring leak history",
+      "Deferred maintenance",
+      "Tenant impact",
+      "Capital planning",
+      "Storm damage",
+      "Equipment or drainage changes"
+    ],
+    "systems": [
+      "TPO",
+      "EPDM",
+      "Modified bitumen",
+      "Coatings",
+      "Metal",
+      "Tile and steep-slope systems"
+    ],
+    "faqs": [
+      [
+        "Can I submit multiple properties?",
+        "Yes. Note the number of sites, cities, roof types, known issues, and desired timing."
+      ],
+      [
+        "Can work be phased around operations?",
+        "Often. The contractor should address access, noise, staging, tenant communication, safety, and operating constraints."
+      ],
+      [
+        "Are maintenance plans available?",
+        "Some contractors may offer recurring inspection and maintenance. Terms vary."
+      ]
+    ]
+  },
+  {
+    "slug": "new-construction-roofing",
+    "title": "New Construction Roofing",
+    "short": "New Construction",
+    "kicker": "Coordinate before roofing becomes critical path",
+    "summary": "Match residential and commercial new-construction roofing requests with system-appropriate professionals.",
+    "answer": "New-construction roofing requires coordination among design documents, deck readiness, dry-in, penetrations, equipment curbs, material lead times, inspections, and downstream trades. Early involvement can clarify scope, alternates, sequencing, and procurement.",
+    "signs": [
+      "Permit set in progress",
+      "Bidding phase",
+      "Material selection",
+      "Schedule coordination",
+      "Value engineering",
+      "Roof package rebid"
+    ],
+    "systems": [
+      "Shingle",
+      "Tile",
+      "Metal",
+      "TPO",
+      "Modified bitumen",
+      "Hybrid assemblies"
+    ],
+    "faqs": [
+      [
+        "When should a roofer be involved?",
+        "Before procurement and critical sequencing are fixed, especially with specialty details or long-lead material."
+      ],
+      [
+        "Can contractors bid from plans?",
+        "Many can, but they may need plans, details, specifications, schedules, addenda, and clear exclusions."
+      ],
+      [
+        "Who coordinates penetrations?",
+        "The construction team should assign responsibility among roofing, mechanical, electrical, plumbing, solar, and other trades."
+      ]
+    ]
+  },
+  {
+    "slug": "roof-maintenance",
+    "title": "Roof Maintenance",
+    "short": "Maintenance",
+    "kicker": "Small details prevent expensive surprises",
+    "summary": "Request preventive maintenance, condition reviews, drainage checks, sealant evaluation, and minor repairs.",
+    "answer": "Roof maintenance identifies and corrects serviceable issues before they become larger failures. Frequency depends on roof type, age, trees, drainage, coastal exposure, equipment traffic, prior repairs, storms, and warranty requirements.",
+    "signs": [
+      "Debris buildup",
+      "Clogged drainage",
+      "Aging sealants",
+      "Frequent roof traffic",
+      "Minor recurring leaks",
+      "Warranty requirements"
+    ],
+    "systems": [
+      "Steep-slope maintenance",
+      "Low-slope maintenance",
+      "Drainage checks",
+      "Flashing review",
+      "Minor repairs"
+    ],
+    "faqs": [
+      [
+        "How often should a roof be inspected?",
+        "Frequency varies by system, age, exposure, manufacturer requirements, and property use."
+      ],
+      [
+        "Can maintenance preserve a warranty?",
+        "Warranty terms vary. Follow written manufacturer and contractor requirements and retain records."
+      ],
+      [
+        "Can maintenance prevent every leak?",
+        "No, but it can reduce avoidable failures and identify conditions requiring repair or planning."
+      ]
+    ]
+  },
+  {
+    "slug": "roof-coatings",
+    "title": "Roof Coatings",
+    "short": "Coatings",
+    "kicker": "Restore where the assembly supports it",
+    "summary": "Explore silicone, acrylic, and other coating options for suitable low-slope and metal roofs.",
+    "answer": "A roof coating can be a restoration option when the existing roof is compatible, adequately attached, sufficiently dry, and repairable. Preparation, reinforcement, thickness, adhesion, drainage, details, and manufacturer requirements determine suitability.",
+    "signs": [
+      "Serviceable aging membrane",
+      "Surface weathering",
+      "Metal corrosion concerns",
+      "Reflectance goal",
+      "Planned restoration cycle",
+      "Localized prior leaks"
+    ],
+    "systems": [
+      "Silicone",
+      "Acrylic",
+      "Urethane",
+      "Metal roof coatings",
+      "Reinforced restoration"
+    ],
+    "faqs": [
+      [
+        "Can coating go over wet insulation?",
+        "Coating over trapped moisture is generally problematic. Moisture investigation and removal may be required."
+      ],
+      [
+        "Does coating fix drainage?",
+        "No. It does not replace correction of major slope, drain, scupper, or structural problems."
+      ],
+      [
+        "How is thickness verified?",
+        "Contractors may track material use and use wet- or dry-film measurements according to the system."
+      ]
+    ]
+  },
+  {
+    "slug": "skylights",
+    "title": "Skylights & Roof Openings",
+    "short": "Skylights",
+    "kicker": "Daylight without compromised details",
+    "summary": "Request skylight inspection, leak evaluation, replacement, or coordination with roof work.",
+    "answer": "Skylight performance depends on the unit, mounting, flashing kit, underlayment integration, roof material, slope, seal condition, and installation. A leak near a skylight may originate from the unit, adjacent roof, flashing, or condensation.",
+    "signs": [
+      "Water staining",
+      "Clouded glazing",
+      "Cracked dome or glass",
+      "Aging seals",
+      "Roof replacement planned",
+      "Ventilation upgrade"
+    ],
+    "systems": [
+      "Deck-mounted skylights",
+      "Curb-mounted skylights",
+      "Tubular daylight devices",
+      "Roof hatches and openings"
+    ],
+    "faqs": [
+      [
+        "Should skylights be replaced during re-roofing?",
+        "Age, condition, compatibility, flashing availability, efficiency, and project economics should be considered while the roof is open."
+      ],
+      [
+        "Is every nearby leak the skylight?",
+        "No. Water can originate upslope, at flashing, from condensation, cracks, or adjacent penetrations."
+      ],
+      [
+        "Can a skylight be removed?",
+        "Often, but framing, deck, insulation, interior finish, and roofing must be restored correctly."
+      ]
+    ]
+  },
+  {
+    "slug": "solar-removal-reinstallation",
+    "title": "Solar Removal & Reinstallation Coordination",
+    "short": "Solar R&R",
+    "kicker": "Coordinate the roof and solar scopes",
+    "summary": "Connect roofing projects that require solar-panel removal, storage, and reinstallation coordination.",
+    "answer": "Roof work beneath solar usually requires clear responsibility for shutdown, panel removal, storage, roof penetrations, attachment layout, reinstallation, inspection, monitoring, and warranties. Roofing and solar scopes should be coordinated before work begins.",
+    "signs": [
+      "Replacement beneath panels",
+      "Leak near attachments",
+      "Storm damage",
+      "Array expansion",
+      "Roof material change",
+      "Warranty coordination"
+    ],
+    "systems": [
+      "Residential photovoltaic arrays",
+      "Commercial rooftop solar",
+      "Solar hot water",
+      "Attachment and flashing review"
+    ],
+    "faqs": [
+      [
+        "Does the roofer remove panels?",
+        "Sometimes, but many projects require a separate qualified solar or electrical provider. Confirm responsibility and licensing in writing."
+      ],
+      [
+        "Can layout change after replacement?",
+        "Potentially, subject to design, code, permits, electrical requirements, engineering, and solar-provider approval."
+      ],
+      [
+        "Who owns penetration leaks?",
+        "Contracts should allocate responsibility for attachments, flashing, sealants, inspections, and future leaks."
+      ]
+    ]
+  },
+  {
+    "slug": "gutters-soffit-fascia",
+    "title": "Gutters, Soffit & Fascia",
+    "short": "Exterior Water Control",
+    "kicker": "Finish the roof edge correctly",
+    "summary": "Request evaluation of gutters, downspouts, fascia, soffit, ventilation, and roof-edge damage.",
+    "answer": "Gutters, fascia, soffit, drip edge, and roof-edge details work together to manage water, protect framing, ventilate assemblies, and finish the exterior. Damage may be isolated or connected to leaks, wind, rot, pests, or drainage.",
+    "signs": [
+      "Overflowing gutters",
+      "Rotten fascia",
+      "Loose soffit",
+      "Staining at eaves",
+      "Storm damage",
+      "Poor downspout discharge"
+    ],
+    "systems": [
+      "Seamless gutters",
+      "Downspouts",
+      "Aluminum fascia",
+      "Vented soffit",
+      "Drip-edge coordination"
+    ],
+    "faqs": [
+      [
+        "Can clogged gutters damage a roof?",
+        "They can contribute to overflow, fascia deterioration, erosion, and water backup at vulnerable details."
+      ],
+      [
+        "Why is soffit ventilation important?",
+        "In vented attics, soffit intake can be part of balanced airflow. Blocking intake may reduce performance."
+      ],
+      [
+        "Should gutters be replaced with the roof?",
+        "Not always, but roof-edge access and flashing changes make coordination useful."
+      ]
+    ]
+  },
+  {
+    "slug": "windows-siding",
+    "title": "Windows & Siding Connections",
+    "short": "Windows & Siding",
+    "kicker": "A broader exterior-envelope pathway",
+    "summary": "Request matching for exterior projects involving roofing, windows, siding, flashing, and storm restoration.",
+    "answer": "Roof, wall, window, and siding transitions form a connected water-management system. When damage crosses multiple assemblies, the project may require coordinated roofing and general-construction scopes rather than isolated repairs.",
+    "signs": [
+      "Wall staining",
+      "Window leakage",
+      "Siding damage",
+      "Roof-to-wall leak",
+      "Storm impact",
+      "Multi-trade renovation"
+    ],
+    "systems": [
+      "Impact windows",
+      "Siding systems",
+      "Roof-to-wall flashing",
+      "Exterior trim",
+      "Storm restoration"
+    ],
+    "faqs": [
+      [
+        "Does the platform install windows or siding?",
+        "No. It submits requests to Kancor Companies whose capabilities and licenses must be confirmed for the scope."
+      ],
+      [
+        "Why are roof-to-wall leaks difficult?",
+        "Water may involve roofing, wall flashing, cladding, openings, sealants, or concealed transitions."
+      ],
+      [
+        "Can one contractor handle multiple scopes?",
+        "Some general contractors can; others coordinate specialists. Confirm responsibilities and licensing in the proposal."
+      ]
+    ]
+  },
+  {
+    "slug": "general-contracting",
+    "title": "General Contracting & Restoration",
+    "short": "General Contracting",
+    "kicker": "When the project extends beyond the roof",
+    "summary": "Request matching for projects involving roofing plus structural, interior, exterior, or storm-restoration work.",
+    "answer": "Some roof losses and projects involve framing, drywall, insulation, electrical, mechanical, windows, siding, or other trades. The platform can qualify requests for independent general-contracting partners, while the selected contractor remains responsible for licensing, scope, permits, subcontractors, and work.",
+    "signs": [
+      "Structural damage",
+      "Interior water damage",
+      "Multi-trade storm loss",
+      "Addition or remodel",
+      "Envelope failure",
+      "Complex permitting"
+    ],
+    "systems": [
+      "Roofing plus interior restoration",
+      "Exterior envelope",
+      "Structural repair",
+      "Remodeling",
+      "New construction"
+    ],
+    "faqs": [
+      [
+        "Can the platform act as my contractor?",
+        "No. Any construction agreement is directly with an Kancor Companies."
+      ],
+      [
+        "How should I verify a contractor?",
+        "Confirm legal name, license, insurance, permit responsibility, references, warranty, scope, and contract terms."
+      ],
+      [
+        "Will one estimate include every trade?",
+        "That depends on the contractor. Review inclusions, exclusions, allowances, subcontracted work, and change orders."
+      ]
+    ]
+  }
+]
