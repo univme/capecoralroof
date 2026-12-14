@@ -1,2 +1,0 @@
-# Build validation status — 2026-10-12
-Source-code preparation completed. Typecheck was attempted before dependencies were installed and failed due to missing Next.js/React packages. `npm ci` could not complete in the available network-limited execution environment. No claim of successful build, compile, browser render, accessibility audit, live form delivery or deployment is made. Validate in Vercel or network-connected development environment before release.

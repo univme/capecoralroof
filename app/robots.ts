@@ -1,10 +1,1 @@
-import type { MetadataRoute } from "next";
-import { siteConfig } from "@/lib/site";
-
-export default function robots(): MetadataRoute.Robots {
-  return {
-    rules:[{ userAgent:"*", allow:"/", disallow:["/api/"] }],
-    sitemap:`${siteConfig.url}/sitemap.xml`,
-    host:siteConfig.url
-  };
-}
+import type {MetadataRoute} from 'next';import {site} from './guides';export default function robots():MetadataRoute.Robots{return {rules:{userAgent:'*',allow:'/'},sitemap:site+'/sitemap.xml'};}

@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  async redirects(){return [
+    {source:'/resources',destination:'/#guides',permanent:false},
+    {source:'/services/roof-replacement',destination:'/compare-roofing-quotes',permanent:false}
+  ];},
   async headers() {
     return [{
       source: "/(.*)",
